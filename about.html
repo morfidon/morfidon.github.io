@@ -4,168 +4,276 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About | Arkadiusz Włodarczyk</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <div id="nav-placeholder"></div>
 
     <main>
-        <section id="about-hero" class="section">
+        <section id="about-hero" class="subpage-hero">
             <p class="eyebrow">About</p>
-            <h1>Hi, I'm Arkadiusz Włodarczyk.</h1>
-            <p>I help people understand programming by turning complex technical ideas into simple, practical explanations.</p>
+            <h1 class="hero-title">Hi, I'm <em class="serif-accent">Arkadiusz Włodarczyk.</em></h1>
+            <p class="hero-lead">I help people understand programming by turning complex technical ideas into simple, practical explanations.</p>
         </section>
 
+        <section id="my-story" class="section-block reveal-on-scroll">
+            <div class="section-header">
+                <p class="section-kicker">01 / Origin</p>
+                <h2>My story</h2>
+            </div>
 
-        <section id="my-story" class="section">
-            <h2>My story</h2>
             <blockquote class="story-quote">
-                When I was 12, a friend showed me a website on a floppy disk. I immediately wanted to build something better.<br><br>
-                A year later I created my first browser game inspired by Dark Age of Camelot. It reached 2000 registered users and 20-40 players online before the hosting provider shut it down due to server load.
+                <p>When I was 12, a friend showed me a website on a floppy disk. I immediately wanted to build something better.</p>
+                <p>A year later I created my first browser game inspired by Dark Age of Camelot. It reached 2000 registered users and 20-40 players online before the hosting provider shut it down due to server load.</p>
             </blockquote>
 
-            <div class="timeline">
-                <article class="timeline-item">
-                    <h3>2001-2002 · Curiosity</h3>
-                    <p>Built my first websites and games at 12-13 years old and discovered how much I enjoy creating things for real users.</p>
+            <div class="vertical-timeline">
+                <article class="v-timeline-item">
+                    <div class="v-timeline-marker" aria-hidden="true"><span></span></div>
+                    <div class="v-timeline-year">2001-2002</div>
+                    <div class="v-timeline-body">
+                        <h3>Curiosity</h3>
+                        <p>Built my first websites and games at 12-13 years old and discovered how much I enjoy creating things for real users.</p>
+                    </div>
                 </article>
-                <article class="timeline-item">
-                    <h3>2000s · Development</h3>
-                    <p>Started working professionally in web development and spent years shipping practical products.</p>
+                <article class="v-timeline-item">
+                    <div class="v-timeline-marker" aria-hidden="true"><span></span></div>
+                    <div class="v-timeline-year">2000s</div>
+                    <div class="v-timeline-body">
+                        <h3>Development</h3>
+                        <p>Started working professionally in web development and spent years shipping practical products.</p>
+                    </div>
                 </article>
-                <article class="timeline-item">
-                    <h3>2010s · Education</h3>
-                    <p>Published programming courses online and built a long-term education business focused on clarity and practical outcomes.</p>
+                <article class="v-timeline-item">
+                    <div class="v-timeline-marker" aria-hidden="true"><span></span></div>
+                    <div class="v-timeline-year">2010s</div>
+                    <div class="v-timeline-body">
+                        <h3>Education</h3>
+                        <p>Published programming courses online and built a long-term education business focused on clarity and practical outcomes.</p>
+                    </div>
                 </article>
-                <article class="timeline-item">
-                    <h3>Today · Building and teaching at scale</h3>
-                    <p>I combine software development, online education, SaaS work, and AI experiments.</p>
+                <article class="v-timeline-item v-timeline-item-active">
+                    <div class="v-timeline-marker" aria-hidden="true"><span></span></div>
+                    <div class="v-timeline-year">Today</div>
+                    <div class="v-timeline-body">
+                        <h3>Building and teaching at scale</h3>
+                        <p>I combine software development, online education, SaaS work, and AI experiments.</p>
+                    </div>
                 </article>
             </div>
         </section>
 
-        <section id="what-i-build" class="section">
-            <h2>Things I build</h2>
-            <ul>
-                <li>Online education platforms</li>
-                <li>SaaS products</li>
-                <li>Developer tools</li>
-                <li>Programming courses</li>
-                <li>AI experiments</li>
-            </ul>
-
-            <p class="section-intro">You can find my work on <a href="https://videokurs.pl" target="_blank" rel="noopener noreferrer">Videokurs.pl</a>, <a href="https://www.udemy.com/user/arkadiuszwodarczyk/" target="_blank" rel="noopener noreferrer">Udemy</a>, <a href="https://github.com/morfidon" target="_blank" rel="noopener noreferrer">GitHub</a>, and <a href="https://www.youtube.com/@GameDevForNoobs" target="_blank" rel="noopener noreferrer">YouTube</a>.</p>
+        <section id="philosophy" class="section-block reveal-on-scroll">
+            <div class="philosophy-poster">
+                <p class="section-kicker">02 / Teaching Philosophy</p>
+                <h2 class="sr-only">My teaching philosophy</h2>
+                <p class="philosophy-statement">
+                    Programming is not difficult. <em class="serif-accent">Bad explanations are.</em>
+                </p>
+                <p class="philosophy-sub">If you explain things step by step, anyone can learn to code.</p>
+            </div>
         </section>
 
-        <section id="philosophy" class="section">
-            <h2>My teaching philosophy</h2>
-            <p class="philosophy-card">Programming is not difficult. Bad explanations are.<br>If you explain things step by step, anyone can learn to code.</p>
+        <section class="section-block reveal-on-scroll" aria-label="Highlights">
+            <div class="about-ledger">
+                <article id="what-i-build" class="about-cell">
+                    <p class="section-kicker">Craft</p>
+                    <h2>Things I build</h2>
+                    <ul class="clean-list">
+                        <li>Online education platforms</li>
+                        <li>SaaS products</li>
+                        <li>Developer tools</li>
+                        <li>Programming courses</li>
+                        <li>AI experiments</li>
+                    </ul>
+                    <p class="about-card-note">You can find my work on <a href="https://videokurs.pl" target="_blank" rel="noopener noreferrer">Videokurs.pl</a>, <a href="https://www.udemy.com/user/arkadiuszwodarczyk/" target="_blank" rel="noopener noreferrer">Udemy</a>, <a href="https://github.com/morfidon" target="_blank" rel="noopener noreferrer">GitHub</a>, and <a href="https://www.youtube.com/@GameDevForNoobs" target="_blank" rel="noopener noreferrer">YouTube</a>.</p>
+                </article>
+
+                <article id="exploring" class="about-cell">
+                    <p class="section-kicker">Focus</p>
+                    <h2>What I'm exploring now</h2>
+                    <ul class="clean-list">
+                        <li>AI agents</li>
+                        <li>LLM systems</li>
+                        <li>Software architecture</li>
+                        <li>Teaching programming at scale</li>
+                    </ul>
+                </article>
+
+                <article id="proud-of" class="about-cell">
+                    <p class="section-kicker">Milestones</p>
+                    <h2>Things I'm proud of</h2>
+                    <ul class="clean-list">
+                        <li>360k+ students taught online</li>
+                        <li>First browser game launched at 13</li>
+                        <li>Courses published in multiple languages</li>
+                        <li>Thousands of student questions answered</li>
+                    </ul>
+                </article>
+
+                <article id="fun-fact" class="about-cell about-cell-warm">
+                    <p class="section-kicker">Behind the scenes</p>
+                    <h2>Fun fact</h2>
+                    <p class="fun-fact-text">I often keep <strong>50+ browser tabs</strong> open while researching and preparing teaching materials.</p>
+                </article>
+            </div>
         </section>
 
-        <section id="exploring" class="section">
-            <h2>What I'm exploring now</h2>
-            <ul>
-                <li>AI agents</li>
-                <li>LLM systems</li>
-                <li>Software architecture</li>
-                <li>Teaching programming at scale</li>
-            </ul>
-        </section>
+        <section id="experience" class="section-block reveal-on-scroll">
+            <div class="section-header">
+                <p class="section-kicker">03 / Experience</p>
+                <h2>Experience</h2>
+            </div>
 
-        <section id="proud-of" class="section">
-            <h2>Things I'm proud of</h2>
-            <ul>
-                <li>350k+ students taught online</li>
-                <li>First browser game launched at 13</li>
-                <li>Courses published in multiple languages</li>
-                <li>Thousands of student questions answered</li>
-            </ul>
-        </section>
-
-        <section id="fun-fact" class="section">
-            <h2>Fun fact</h2>
-            <p>I often keep 50+ browser tabs open while researching and preparing teaching materials.</p>
-        </section>
-
-        <section id="experience" class="section">
-            <h2>Experience</h2>
-            <div class="timeline">
-                <article class="timeline-item">
+            <div class="experience-split">
+                <article class="experience-lead">
+                    <div class="experience-meta-row">
+                        <span class="experience-period">2012 — Present</span>
+                        <span class="experience-badge">videokurs.pl</span>
+                    </div>
                     <h3>Owner · Self-employed (2012 — Present)</h3>
                     <p>I run an independent education business through videokurs.pl, creating practical technical training and long-term value for learners.</p>
                 </article>
-                <article class="timeline-item">
-                    <h3>Educator who simplifies complexity</h3>
-                    <p>I explain software like LEGO blocks: understandable parts that become robust systems when combined step by step.</p>
-                </article>
-                <article class="timeline-item">
-                    <h3>Builder mindset in every project</h3>
-                    <p>From idea to production, I focus on clarity, usability, and momentum—shipping things people can use in real life.</p>
-                </article>
+
+                <div class="experience-pillars">
+                    <article class="experience-pillar">
+                        <span class="experience-period">Teaching</span>
+                        <h3>Educator who simplifies complexity</h3>
+                        <p>I explain software like LEGO blocks: understandable parts that become robust systems when combined step by step.</p>
+                    </article>
+                    <article class="experience-pillar">
+                        <span class="experience-period">Execution</span>
+                        <h3>Builder mindset in every project</h3>
+                        <p>From idea to production, I focus on clarity, usability, and momentum—shipping things people can use in real life.</p>
+                    </article>
+                </div>
             </div>
         </section>
 
-        <section id="skills" class="section">
-            <h2>Core Skills</h2>
-            <div class="skills-wrap">
-                <span class="skill-chip">React</span>
-                <span class="skill-chip">TypeScript</span>
-                <span class="skill-chip">JavaScript</span>
-                <span class="skill-chip">Python</span>
-                <span class="skill-chip">REST API Integration</span>
-                <span class="skill-chip">SaaS Development</span>
-                <span class="skill-chip">Data Visualization</span>
-                <span class="skill-chip">Git · CI/CD · GCP</span>
-                <span class="skill-chip">SEO · Security · Databases</span>
-                <span class="skill-chip">Course & Curriculum Design</span>
+        <section id="skills" class="section-block reveal-on-scroll">
+            <div class="section-header">
+                <p class="section-kicker">04 / Stack</p>
+                <h2>Core Skills</h2>
+            </div>
+            <div class="skill-group skill-group-full surface-card">
+                <div class="badge-grid">
+                    <span class="skill-badge"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" loading="lazy"></span>
+                    <span class="skill-badge"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" loading="lazy"></span>
+                    <span class="skill-badge"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" loading="lazy"></span>
+                    <span class="skill-badge"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" loading="lazy"></span>
+                    <span class="skill-badge"><img src="https://img.shields.io/badge/REST%20API%20Integration-0A9396?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API Integration" loading="lazy"></span>
+                    <span class="skill-badge"><img src="https://img.shields.io/badge/SaaS%20Development-7B2CBF?style=for-the-badge&logo=vercel&logoColor=white" alt="SaaS Development" loading="lazy"></span>
+                    <span class="skill-badge"><img src="https://img.shields.io/badge/Data%20Visualization-6C63FF?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Data Visualization" loading="lazy"></span>
+                    <span class="skill-badge"><img src="https://img.shields.io/badge/Git%20%C2%B7%20CI%2FCD%20%C2%B7%20GCP-1D3557?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Git CI/CD GCP" loading="lazy"></span>
+                    <span class="skill-badge"><img src="https://img.shields.io/badge/SEO%20%C2%B7%20Security%20%C2%B7%20Databases-2A9D8F?style=for-the-badge&logo=google&logoColor=white" alt="SEO Security Databases" loading="lazy"></span>
+                    <span class="skill-badge"><img src="https://img.shields.io/badge/Course%20%26%20Curriculum%20Design-E76F51?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Course and Curriculum Design" loading="lazy"></span>
+                </div>
             </div>
         </section>
 
-        <section id="projects" class="section">
-            <h2>Selected Courses</h2>
+        <section id="projects" class="section-block reveal-on-scroll">
+            <div class="section-header">
+                <p class="section-kicker">05 / Courses</p>
+                <h2>Selected Courses</h2>
+            </div>
             <div class="course-grid">
-                <article class="course-card" tabindex="0">
-                    <div class="course-content">
+                <article class="course-card surface-card" tabindex="0">
+                    <div class="course-visual course-visual-cpp" aria-hidden="true">
+                        <div class="code-window-bar">
+                            <span class="window-dots"><i></i><i></i><i></i></span>
+                            <span class="window-file">systems.cpp</span>
+                            <span class="lang-tag lang-cpp">C++</span>
+                        </div>
+                        <pre class="code-preview"><code><span class="tok-kw">template</span>&lt;<span class="tok-kw">typename</span> <span class="tok-type">T</span>&gt;
+<span class="tok-kw">auto</span> <span class="tok-fn">buildSolidCode</span>(<span class="tok-kw">const</span> <span class="tok-type">T</span>&amp; core) {
+    <span class="tok-kw">return</span> core.<span class="tok-fn">master</span>(<span class="tok-str">"real-world"</span>);
+}</code></pre>
+                    </div>
+                    <div class="course-body">
                         <p class="course-meta">C++ · Beginner → Advanced</p>
                         <h3>C++: From Beginner to Expert</h3>
                         <p>A complete path for learners who want to master C++ fundamentals and write solid real-world code with confidence.</p>
+                        <a href="https://www.udemy.com/course/video-course-c-from-beginner-to-expert/?referralCode=F835B8AEE9C81FFE5BE5" class="course-link" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h8a4 4 0 0 1 4 4v2h-2V8a2 2 0 0 0-2-2H5v8h5v2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm8.3 7 1.4-1.4L20 15l-5.3 5.4-1.4-1.4 2.9-3H11v-2h5.2l-2.9-3Z" fill="currentColor"/></svg>
+                            Open on Udemy
+                            <span class="link-arrow" aria-hidden="true">→</span>
+                        </a>
                     </div>
-                    <a href="https://www.udemy.com/course/video-course-c-from-beginner-to-expert/?referralCode=F835B8AEE9C81FFE5BE5" class="course-link" target="_blank" rel="noopener noreferrer">Open on Udemy</a>
                 </article>
-                <article class="course-card" tabindex="0">
-                    <div class="course-content">
+                <article class="course-card surface-card" tabindex="0">
+                    <div class="course-visual course-visual-js" aria-hidden="true">
+                        <div class="code-window-bar">
+                            <span class="window-dots"><i></i><i></i><i></i></span>
+                            <span class="window-file">app.js</span>
+                            <span class="lang-tag lang-js">JS</span>
+                        </div>
+                        <pre class="code-preview"><code><span class="tok-kw">export async function</span> <span class="tok-fn">bringLifeToSite</span>(ui) {
+    <span class="tok-kw">const</span> state = <span class="tok-kw">await</span> ui.<span class="tok-fn">mount</span>();
+    <span class="tok-kw">return</span> state.<span class="tok-fn">render</span>(<span class="tok-str">"interactive"</span>);
+}</code></pre>
+                    </div>
+                    <div class="course-body">
                         <p class="course-meta">JavaScript · Beginner → Advanced</p>
                         <h3>JavaScript from Beginner to Expert</h3>
                         <p>A practical roadmap to build strong front-end foundations, understand core language mechanics, and build interactive websites.</p>
+                        <a href="https://www.udemy.com/course/javascript-from-beginner-to-expert-bring-life-to-your-site/?referralCode=631D070753541D58F328" class="course-link" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h8a4 4 0 0 1 4 4v2h-2V8a2 2 0 0 0-2-2H5v8h5v2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm8.3 7 1.4-1.4L20 15l-5.3 5.4-1.4-1.4 2.9-3H11v-2h5.2l-2.9-3Z" fill="currentColor"/></svg>
+                            Open on Udemy
+                            <span class="link-arrow" aria-hidden="true">→</span>
+                        </a>
                     </div>
-                    <a href="https://www.udemy.com/course/javascript-from-beginner-to-expert-bring-life-to-your-site/?referralCode=631D070753541D58F328" class="course-link" target="_blank" rel="noopener noreferrer">Open on Udemy</a>
                 </article>
             </div>
         </section>
 
-        <section id="testimonials" class="section">
-            <h2>What Students Say</h2>
-            <div class="testimonials-grid">
-                <blockquote>
-                    “The balance of theory and practical examples made programming much easier to understand.”
-                    <cite>Udemy student · C++ course</cite>
+        <section id="testimonials" class="section-block reveal-on-scroll">
+            <div class="section-header">
+                <p class="section-kicker">06 / Reviews</p>
+                <h2>What Students Say</h2>
+            </div>
+            <div class="testimonials-strip">
+                <blockquote class="testimonial-col">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <p class="testimonial-quote">“The balance of theory and practical examples made programming much easier to understand.”</p>
+                    <footer class="testimonial-footer">
+                        <span class="avatar-badge" aria-hidden="true">AK</span>
+                        <cite>Udemy student · C++ course</cite>
+                    </footer>
                 </blockquote>
-                <blockquote>
-                    “Arkadiusz focuses on the important parts and explains the core of JavaScript in detail.”
-                    <cite>Udemy student · JavaScript course</cite>
+                <blockquote class="testimonial-col">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <p class="testimonial-quote">“Arkadiusz focuses on the important parts and explains the core of JavaScript in detail.”</p>
+                    <footer class="testimonial-footer">
+                        <span class="avatar-badge" aria-hidden="true">MJ</span>
+                        <cite>Udemy student · JavaScript course</cite>
+                    </footer>
                 </blockquote>
-                <blockquote>
-                    “This is one of the best structured courses I’ve taken—from basics to advanced topics.”
-                    <cite>Udemy student · C++ course</cite>
+                <blockquote class="testimonial-col">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <p class="testimonial-quote">“This is one of the best structured courses I’ve taken—from basics to advanced topics.”</p>
+                    <footer class="testimonial-footer">
+                        <span class="avatar-badge" aria-hidden="true">KP</span>
+                        <cite>Udemy student · C++ course</cite>
+                    </footer>
                 </blockquote>
             </div>
         </section>
 
-
-        <section id="contact-cta" class="section">
-            <h2>Let's connect</h2>
-            <p>If you want help choosing the right learning path or want to collaborate on a product, I'd love to hear from you.</p>
-            <a href="contact.html" class="cta-button">Contact me</a>
+        <section id="contact-cta" class="section-block reveal-on-scroll">
+            <div class="cta-banner">
+                <p class="eyebrow">Get in touch</p>
+                <h2>Let's <em class="serif-accent">connect</em></h2>
+                <p class="cta-subtitle">If you want help choosing the right learning path or want to collaborate on a product, I'd love to hear from you.</p>
+                <div class="cta-banner-actions">
+                    <a href="contact.html" class="cta-button">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm0 2v.7L12 13l9-5.3V7H3Zm18 3-8.5 5a1 1 0 0 1-1 0L3 10v7h18v-7Z" fill="currentColor"/></svg>
+                        Contact me
+                    </a>
+                </div>
+            </div>
         </section>
     </main>
 

@@ -3,257 +3,509 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arkadiusz Włodarczyk | Builder, Educator & AI Product Engineer</title>
+    <title>Arkadiusz Włodarczyk | Builder, Educator &amp; AI Product Engineer</title>
     <meta name="description" content="Arkadiusz Włodarczyk (Morfidon) builds real products: global programming education, SaaS platforms, and AI-powered systems.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <div id="nav-placeholder"></div>
 
     <main>
-        <section id="hero" class="section">
+        <!-- HERO -->
+        <section id="hero" class="hero-section">
             <div class="hero-grid">
-                <div>
+                <div class="hero-copy">
                     <p class="eyebrow">Arkadiusz Włodarczyk · Morfidon</p>
-                    <h1>Software engineer. Educator. Builder with global impact.</h1>
-                    <p class="hero-lead">I build software, teach programming, and turn complex ideas into clear systems used by <strong>350,000+ learners</strong> worldwide.</p>
+                    <h1 class="hero-title">
+                        Software engineer.<br>
+                        Educator. Builder with <em class="serif-accent">global impact.</em>
+                    </h1>
+                    <p class="hero-lead">
+                        I build software, teach programming, and turn complex ideas into clear systems used by <strong>360,000+ learners</strong> worldwide.
+                    </p>
                     <div class="hero-actions">
-                        <a href="#achievements" class="cta-button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18v2H3v-2Zm2-3.5 4.4-4.4 3 3L18.6 7 20 8.4l-7.6 7.6-3-3L6.4 16 5 14.5Z" fill="currentColor"/></svg>See Impact</a>
-                        <a href="#builder-playbook" class="ghost-button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14.6 2-1 1 1.7 1.7-2 2A6.9 6.9 0 0 0 12 6.6 7 7 0 1 0 19 13c0-.5 0-.9-.1-1.4l2-2 1.7 1.7 1-1L14.6 2ZM7 13a5 5 0 1 1 8.5 3.5A5 5 0 0 1 7 13Zm5-2.3a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6Z" fill="currentColor"/></svg>How I Build</a>
+                        <a href="#achievements" class="cta-button">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18v2H3v-2Zm2-3.5 4.4-4.4 3 3L18.6 7 20 8.4l-7.6 7.6-3-3L6.4 16 5 14.5Z" fill="currentColor"/></svg>
+                            See Impact
+                        </a>
+                        <a href="#builder-playbook" class="ghost-button">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14.6 2-1 1 1.7 1.7-2 2A6.9 6.9 0 0 0 12 6.6 7 7 0 1 0 19 13c0-.5 0-.9-.1-1.4l2-2 1.7 1.7 1-1L14.6 2ZM7 13a5 5 0 1 1 8.5 3.5A5 5 0 0 1 7 13Zm5-2.3a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6Z" fill="currentColor"/></svg>
+                            How I Build
+                        </a>
                     </div>
                 </div>
-                <aside class="hero-trust" aria-label="Trust badge">
-                    <p class="hero-trust-value">350,000+ students</p>
-                    <p class="hero-trust-text">Trusted worldwide</p>
-                    <p class="hero-trust-platforms"><a href="https://www.udemy.com/user/arkadiuszwodarczyk/" target="_blank" rel="noopener noreferrer">Udemy</a> • <a href="https://www.youtube.com/@GameDevForNoobs" target="_blank" rel="noopener noreferrer">YouTube</a> • <a href="https://videokurs.pl" target="_blank" rel="noopener noreferrer">Videokurs.pl</a></p>
+
+                <aside class="hero-profile surface-card hero-reveal" aria-label="Trust badge">
+                    <div class="profile-header">
+                        <!-- Optional: Replace .profile-avatar with <img class="profile-avatar-img" src="assets/avatar.jpg" alt="Arkadiusz Włodarczyk"> -->
+                        <div class="profile-avatar" aria-hidden="true">
+                            <span>AW</span>
+                        </div>
+                        <div class="profile-meta">
+                            <p class="profile-name">Arkadiusz Włodarczyk</p>
+                            <p class="profile-role">Builder · Educator · AI Product Engineer</p>
+                        </div>
+                    </div>
+
+                    <div class="hero-trust-metric">
+                        <div class="hero-trust-copy">
+                            <p class="hero-trust-value"><span class="metric-value-inline" data-count="360000" data-suffix="+">360,000+</span> students</p>
+                            <p class="hero-trust-text">Trusted worldwide</p>
+                        </div>
+                        <svg class="sparkline" viewBox="0 0 120 44" fill="none" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="44" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#e8a849" stop-opacity="0.28"/>
+                                    <stop offset="100%" stop-color="#e8a849" stop-opacity="0"/>
+                                </linearGradient>
+                            </defs>
+                            <path class="sparkline-area" d="M4 38 C24 36, 36 31, 52 25 C68 19, 82 14, 96 10 C104 7.5, 111 5.5, 116 4 L116 42 L4 42 Z" fill="url(#sparkFill)"/>
+                            <path class="sparkline-line" d="M4 38 C24 36, 36 31, 52 25 C68 19, 82 14, 96 10 C104 7.5, 111 5.5, 116 4" stroke="#e8a849" stroke-width="2" stroke-linecap="round"/>
+                            <circle class="sparkline-dot" cx="116" cy="4" r="3" fill="#e8a849"/>
+                        </svg>
+                    </div>
+
+                    <div class="hero-trust-platforms">
+                        <a href="https://www.udemy.com/user/arkadiuszwodarczyk/" class="platform-pill" target="_blank" rel="noopener noreferrer">Udemy</a>
+                        <a href="https://www.youtube.com/@GameDevForNoobs" class="platform-pill" target="_blank" rel="noopener noreferrer">YouTube</a>
+                        <a href="https://videokurs.pl" class="platform-pill" target="_blank" rel="noopener noreferrer">Videokurs.pl</a>
+                    </div>
+
+                    <div class="profile-terminal" aria-hidden="true">
+                        <span class="terminal-prompt">$</span>
+                        <span class="terminal-cmd" data-type="ship --clarity --scale">ship --clarity --scale</span>
+                        <span class="terminal-caret"></span>
+                        <span class="terminal-badge">since 2000</span>
+                    </div>
                 </aside>
             </div>
-            <nav class="section-links" aria-label="Home sections">
-                <a href="#metrics"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h4v7H4v-7Zm6-9h4v16h-4V4Zm6 5h4v11h-4V9Z" fill="currentColor"/></svg>Impact</a>
-                <a href="#projects"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h11a3 3 0 0 1 3 3v11H7a3 3 0 0 1-3-3V5Zm2 2v9a1 1 0 0 0 1 1h9V8a1 1 0 0 0-1-1H6Zm13 1h2v10h-2V8Z" fill="currentColor"/></svg>Courses</a>
-                <a href="#achievements"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3H5a2 2 0 0 0-2 2v4h18V5a2 2 0 0 0-2-2Zm-4 13h6v5h-6v-5ZM3 11h6v10H5a2 2 0 0 1-2-2V11Zm8 0h2v10h-2V11Z" fill="currentColor"/></svg>Achievements</a>
-                <a href="#builder-playbook"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14.6 2-1 1 1.7 1.7-2 2A6.9 6.9 0 0 0 12 6.6 7 7 0 1 0 19 13c0-.5 0-.9-.1-1.4l2-2 1.7 1.7 1-1L14.6 2ZM7 13a5 5 0 1 1 8.5 3.5A5 5 0 0 1 7 13Zm5-2.3a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6Z" fill="currentColor"/></svg>How I Build</a>
-                <a href="#experience"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 5v5.6l4 2.4-1 1.7-5-3V7h2Z" fill="currentColor"/></svg>Experience</a>
-                <a href="#origin-story"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8h-2a6 6 0 1 1-1.8-4.3L13 11h7V4l-2.4 2.4A7.9 7.9 0 0 0 12 4Z" fill="currentColor"/></svg>Timeline</a>
-                <a href="#skills"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1 7l11 5 9-4.1V14h2V7L12 2Zm0 11L5 9.8v4.8c0 2.5 3.1 4.5 7 4.5s7-2 7-4.5V9.8L12 13Z" fill="currentColor"/></svg>Skills</a>
-                <a href="#now"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 6v6c0 5 3.4 9.6 8 10.8 4.6-1.2 8-5.8 8-10.8V6l-8-4Zm-1 6h2v5h-2V8Zm0 6h2v2h-2v-2Z" fill="currentColor"/></svg>Now</a>
-                <a href="#testimonials"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4V4Zm9 0h7v7h-7V4ZM4 13h7v7H4v-7Zm9 0h7v7h-7v-7Z" fill="currentColor"/></svg>Testimonials</a>
-            </nav>
         </section>
 
-        <section id="personal-line" class="section section-alt">
-            <h2>One personal note</h2>
-            <p>I started coding around 2000.</p>
-            <p>First simple websites.</p>
-            <p>Then courses.</p>
-            <p>Then platforms used by hundreds of thousands of people.</p>
-            <p>Still learning.</p>
-        </section>
+        <!-- IMPACT AT A GLANCE (MONUMENTAL EDITORIAL STAT STRIP) -->
+        <section id="metrics" class="section-block section-metrics reveal-on-scroll">
+            <div class="section-header-inline">
+                <p class="section-kicker">01 / Impact</p>
+                <h2>Impact at a glance</h2>
+            </div>
 
-        <section id="metrics" class="section">
-            <h2>Impact at a glance</h2>
-            <div class="metrics-grid">
-                <article class="metric-card reveal-on-scroll">
-                    <p class="metric-value" data-count="350000" data-suffix="+">0</p>
-                    <p class="metric-label"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1 7l11 5 9-4.1V14h2V7L12 2Zm0 11L5 9.8v4.8c0 2.5 3.1 4.5 7 4.5s7-2 7-4.5V9.8L12 13Z" fill="currentColor"/></svg>Students worldwide</p>
+            <div class="metrics-strip">
+                <article class="metric-cell">
+                    <p class="metric-value" data-count="360000" data-suffix="+">360,000+</p>
+                    <p class="metric-label">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1 7l11 5 9-4.1V14h2V7L12 2Zm0 11L5 9.8v4.8c0 2.5 3.1 4.5 7 4.5s7-2 7-4.5V9.8L12 13Z" fill="currentColor"/></svg>
+                        Students worldwide
+                    </p>
                 </article>
-                <article class="metric-card reveal-on-scroll">
-                    <p class="metric-value" data-count="27" data-suffix="+">0</p>
-                    <p class="metric-label"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a3 3 0 0 1 3-3h12a1 1 0 0 1 1 1v15.5a1 1 0 0 1-1.6.8L14 16.1l-4.4 3.2a1 1 0 0 1-1.6-.8V4H7a1 1 0 0 0-1 1v15H4V5Zm6 9.5 2-1.4 2 1.4V4h-4v10.5Z" fill="currentColor"/></svg>Programming courses published</p>
+                <article class="metric-cell">
+                    <p class="metric-value" data-count="27" data-suffix="+">27+</p>
+                    <p class="metric-label">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a3 3 0 0 1 3-3h12a1 1 0 0 1 1 1v15.5a1 1 0 0 1-1.6.8L14 16.1l-4.4 3.2a1 1 0 0 1-1.6-.8V4H7a1 1 0 0 0-1 1v15H4V5Zm6 9.5 2-1.4 2 1.4V4h-4v10.5Z" fill="currentColor"/></svg>
+                        Programming courses published
+                    </p>
                 </article>
-                <article class="metric-card reveal-on-scroll">
-                    <p class="metric-value" data-count="50000" data-suffix="+">0</p>
-                    <p class="metric-label"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9L12 3Z" fill="currentColor"/></svg>Student reviews collected</p>
+                <article class="metric-cell">
+                    <p class="metric-value" data-count="50000" data-suffix="+">50,000+</p>
+                    <p class="metric-label">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9L12 3Z" fill="currentColor"/></svg>
+                        Student reviews collected
+                    </p>
                 </article>
-                <article class="metric-card reveal-on-scroll">
-                    <p class="metric-value" data-count="20" data-suffix="+ years">0</p>
-                    <p class="metric-label"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-5 11.9V17a3 3 0 0 0 3 3h4a3 3 0 0 0 3-3v-3.1A7 7 0 0 0 12 2Zm-2 16a1 1 0 0 1-1-1h6a1 1 0 0 1-1 1h-4Z" fill="currentColor"/></svg>Programming and product building</p>
+                <article class="metric-cell">
+                    <p class="metric-value" data-count="20" data-suffix="+ years">20+ years</p>
+                    <p class="metric-label">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-5 11.9V17a3 3 0 0 0 3 3h4a3 3 0 0 0 3-3v-3.1A7 7 0 0 0 12 2Zm-2 16a1 1 0 0 1-1-1h6a1 1 0 0 1-1 1h-4Z" fill="currentColor"/></svg>
+                        Programming and product building
+                    </p>
                 </article>
             </div>
         </section>
 
-        <section id="projects" class="section section-alt reveal-on-scroll">
-            <h2>Selected Courses</h2>
+        <!-- PERSONAL NOTE + NOW SPLIT -->
+        <section class="section-block reveal-on-scroll" aria-label="Personal note and current focus">
+            <div class="manifest-grid">
+                <div id="personal-line" class="manifest-editorial">
+                    <p class="section-kicker">02 / Note</p>
+                    <h2>One personal note</h2>
+                    <div class="manifest-lines">
+                        <p class="manifest-line">I started coding around 2000.</p>
+                        <p class="manifest-line">First simple websites.</p>
+                        <p class="manifest-line">Then courses.</p>
+                        <p class="manifest-line">Then platforms used by hundreds of thousands of people.</p>
+                        <p class="manifest-line manifest-line-final"><em class="serif-accent">Still learning.</em></p>
+                    </div>
+                </div>
+
+                <aside id="now" class="now-card surface-card">
+                    <div class="now-header">
+                        <span class="now-kicker">
+                            <span class="now-indicator" aria-hidden="true"></span>
+                            Active focus
+                        </span>
+                        <span class="mono-label">NOW</span>
+                    </div>
+                    <h2>Now</h2>
+                    <p class="now-intro">Currently building and exploring:</p>
+                    <ul class="now-list">
+                        <li>
+                            <span class="now-index">01</span>
+                            <span>AI agents for real workflows</span>
+                        </li>
+                        <li>
+                            <span class="now-index">02</span>
+                            <span>LLM systems for code understanding</span>
+                        </li>
+                        <li>
+                            <span class="now-index">03</span>
+                            <span>New developer education formats</span>
+                        </li>
+                        <li>
+                            <span class="now-index">04</span>
+                            <span>Scalable software architecture</span>
+                        </li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <!-- SELECTED COURSES -->
+        <section id="projects" class="section-block reveal-on-scroll">
+            <div class="section-header section-header-row">
+                <div>
+                    <p class="section-kicker">03 / Education</p>
+                    <h2>Selected Courses</h2>
+                </div>
+                <a href="https://www.udemy.com/user/arkadiuszwodarczyk/" class="text-link" target="_blank" rel="noopener noreferrer">
+                    All 27+ courses on Udemy
+                    <svg class="icon-xs" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M4.5 11.5 11.5 4.5M6 4.5h5.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+
             <div class="course-grid">
-                <article class="course-card" tabindex="0">
-                    <div class="course-content">
+                <article class="course-card surface-card" tabindex="0">
+                    <div class="course-visual course-visual-cpp" aria-hidden="true">
+                        <div class="code-window-bar">
+                            <span class="window-dots"><i></i><i></i><i></i></span>
+                            <span class="window-file">systems.cpp</span>
+                            <span class="lang-tag lang-cpp">C++</span>
+                        </div>
+                        <pre class="code-preview"><code><span class="tok-kw">template</span>&lt;<span class="tok-kw">typename</span> <span class="tok-type">T</span>&gt;
+<span class="tok-kw">auto</span> <span class="tok-fn">buildSolidCode</span>(<span class="tok-kw">const</span> <span class="tok-type">T</span>&amp; core) {
+    <span class="tok-kw">return</span> core.<span class="tok-fn">master</span>(<span class="tok-str">"real-world"</span>);
+}</code></pre>
+                    </div>
+                    <div class="course-body">
                         <p class="course-meta">C++ · Beginner → Advanced</p>
                         <h3>C++: From Beginner to Expert</h3>
                         <p>A complete path for learners who want to master C++ fundamentals and write solid real-world code with confidence.</p>
+                        <a href="https://www.udemy.com/course/video-course-c-from-beginner-to-expert/?referralCode=F835B8AEE9C81FFE5BE5" class="course-link" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h8a4 4 0 0 1 4 4v2h-2V8a2 2 0 0 0-2-2H5v8h5v2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm8.3 7 1.4-1.4L20 15l-5.3 5.4-1.4-1.4 2.9-3H11v-2h5.2l-2.9-3Z" fill="currentColor"/></svg>
+                            Open on Udemy
+                            <span class="link-arrow" aria-hidden="true">→</span>
+                        </a>
                     </div>
-                    <a href="https://www.udemy.com/course/video-course-c-from-beginner-to-expert/?referralCode=F835B8AEE9C81FFE5BE5" class="course-link" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h8a4 4 0 0 1 4 4v2h-2V8a2 2 0 0 0-2-2H5v8h5v2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm8.3 7 1.4-1.4L20 15l-5.3 5.4-1.4-1.4 2.9-3H11v-2h5.2l-2.9-3Z" fill="currentColor"/></svg>Open on Udemy →</a>
                 </article>
-                <article class="course-card" tabindex="0">
-                    <div class="course-content">
+
+                <article class="course-card surface-card" tabindex="0">
+                    <div class="course-visual course-visual-js" aria-hidden="true">
+                        <div class="code-window-bar">
+                            <span class="window-dots"><i></i><i></i><i></i></span>
+                            <span class="window-file">app.js</span>
+                            <span class="lang-tag lang-js">JS</span>
+                        </div>
+                        <pre class="code-preview"><code><span class="tok-kw">export async function</span> <span class="tok-fn">bringLifeToSite</span>(ui) {
+    <span class="tok-kw">const</span> state = <span class="tok-kw">await</span> ui.<span class="tok-fn">mount</span>();
+    <span class="tok-kw">return</span> state.<span class="tok-fn">render</span>(<span class="tok-str">"interactive"</span>);
+}</code></pre>
+                    </div>
+                    <div class="course-body">
                         <p class="course-meta">JavaScript · Beginner → Advanced</p>
                         <h3>JavaScript from Beginner to Expert</h3>
                         <p>A practical roadmap to build strong front-end foundations, understand core language mechanics, and build interactive websites.</p>
+                        <a href="https://www.udemy.com/course/javascript-from-beginner-to-expert-bring-life-to-your-site/?referralCode=631D070753541D58F328" class="course-link" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h8a4 4 0 0 1 4 4v2h-2V8a2 2 0 0 0-2-2H5v8h5v2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm8.3 7 1.4-1.4L20 15l-5.3 5.4-1.4-1.4 2.9-3H11v-2h5.2l-2.9-3Z" fill="currentColor"/></svg>
+                            Open on Udemy
+                            <span class="link-arrow" aria-hidden="true">→</span>
+                        </a>
                     </div>
-                    <a href="https://www.udemy.com/course/javascript-from-beginner-to-expert-bring-life-to-your-site/?referralCode=631D070753541D58F328" class="course-link" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h8a4 4 0 0 1 4 4v2h-2V8a2 2 0 0 0-2-2H5v8h5v2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm8.3 7 1.4-1.4L20 15l-5.3 5.4-1.4-1.4 2.9-3H11v-2h5.2l-2.9-3Z" fill="currentColor"/></svg>Open on Udemy →</a>
                 </article>
             </div>
-            <p class="more-courses-note">You can find all courses on <a href="https://www.udemy.com/user/arkadiuszwodarczyk/" target="_blank" rel="noopener noreferrer">Udemy</a>, plus additional content on <a href="https://www.skillshare.com/en/r/user/morfidon" target="_blank" rel="noopener noreferrer">Skillshare</a> and <a href="https://www.youtube.com/@GameDevForNoobs" target="_blank" rel="noopener noreferrer">YouTube</a>.</p>
+
+            <p class="more-courses-note">
+                You can find all courses on <a href="https://www.udemy.com/user/arkadiuszwodarczyk/" target="_blank" rel="noopener noreferrer">Udemy</a>, plus additional content on <a href="https://www.skillshare.com/en/r/user/morfidon" target="_blank" rel="noopener noreferrer">Skillshare</a> and <a href="https://www.youtube.com/@GameDevForNoobs" target="_blank" rel="noopener noreferrer">YouTube</a>.
+            </p>
         </section>
 
-        <section id="achievements" class="section featured-achievements reveal-on-scroll">
-            <h2>Key Achievements (Impact over buzzwords)</h2>
-            <p class="section-intro">This CV is not a list of technologies. It is proof of shipped outcomes with measurable scale.</p>
-            <div class="achievement-grid">
-                <article class="achievement-card">
-                    <p class="achievement-tag">Global Education Scale</p>
-                    <h3>Built courses for 350,000+ students worldwide</h3>
+        <!-- KEY ACHIEVEMENTS (HAIRLINE EDITORIAL LEDGER — NO GHOST CARDS) -->
+        <section id="achievements" class="section-block reveal-on-scroll">
+            <div class="section-header">
+                <p class="section-kicker">04 / Outcomes</p>
+                <h2>Key Achievements <em class="serif-accent">(Impact over buzzwords)</em></h2>
+                <p class="section-intro">This CV is not a list of technologies. It is proof of shipped outcomes with measurable scale.</p>
+            </div>
+
+            <div class="achievement-ledger">
+                <article class="achievement-row">
+                    <div class="achievement-head">
+                        <span class="mono-step">01</span>
+                        <span class="achievement-tag">Global Education Scale</span>
+                    </div>
+                    <h3>Built courses for 360,000+ students worldwide</h3>
                     <p>Designed complete learning paths in C#, C++, Java, JavaScript, HTML/CSS, PHP &amp; MySQL, and Python, published in Polish and English.</p>
                 </article>
-                <article class="achievement-card">
-                    <p class="achievement-tag">SaaS Product Engineering</p>
+
+                <article class="achievement-row">
+                    <div class="achievement-head">
+                        <span class="mono-step">02</span>
+                        <span class="achievement-tag">SaaS Product Engineering</span>
+                    </div>
                     <h3>Designed a multi-tenant SaaS platform from scratch</h3>
                     <p>Built production features such as tenant-aware architecture, operational reporting, and workflows supporting real organizations.</p>
                 </article>
-                <article class="achievement-card">
-                    <p class="achievement-tag">AI-native Delivery</p>
+
+                <article class="achievement-row">
+                    <div class="achievement-head">
+                        <span class="mono-step">03</span>
+                        <span class="achievement-tag">AI-native Delivery</span>
+                    </div>
                     <h3>Implemented practical AI/LLM workflows</h3>
                     <p>Worked on AI agent flows for automation, code understanding, and content support with practical measurable outcomes.</p>
                 </article>
-                <article class="achievement-card">
-                    <p class="achievement-tag">Shipping Mindset</p>
+
+                <article class="achievement-row">
+                    <div class="achievement-head">
+                        <span class="mono-step">04</span>
+                        <span class="achievement-tag">Shipping Mindset</span>
+                    </div>
                     <h3>Delivered real products, not demo projects</h3>
                     <p>Built, optimized, and maintained web platforms used by actual users, balancing quality, performance, and business outcomes.</p>
                 </article>
             </div>
         </section>
 
-        <section id="builder-playbook" class="section">
-            <h2>Builder Playbook</h2>
-            <div class="playbook-flow">
-                <article class="playbook-step reveal-on-scroll">
+        <!-- BUILDER PLAYBOOK (ARCHITECTURAL TYPOGRAPHIC BAND — NO BOXED CARDS) -->
+        <section id="builder-playbook" class="section-block reveal-on-scroll">
+            <div class="section-header">
+                <p class="section-kicker">05 / Process</p>
+                <h2>Builder Playbook</h2>
+            </div>
+
+            <div class="playbook-band">
+                <article class="playbook-col">
+                    <span class="playbook-index">01</span>
                     <h3>1. User pain</h3>
                     <p>Start by finding what is confusing, slow, or expensive for real users.</p>
                 </article>
-                <article class="playbook-step reveal-on-scroll">
+
+                <article class="playbook-col">
+                    <span class="playbook-index">02</span>
                     <h3>2. Simple foundations</h3>
                     <p>Build architecture that can scale without making the product harder to use.</p>
                 </article>
-                <article class="playbook-step reveal-on-scroll">
+
+                <article class="playbook-col">
+                    <span class="playbook-index">03</span>
                     <h3>3. Feedback loops</h3>
                     <p>Iterate using analytics and user behavior, not assumptions.</p>
                 </article>
-                <article class="playbook-step reveal-on-scroll">
+
+                <article class="playbook-col">
+                    <span class="playbook-index">04</span>
                     <h3>4. Measurable results</h3>
                     <p>Ship for adoption, retention, performance, and outcomes.</p>
                 </article>
             </div>
         </section>
 
-        <section id="experience" class="section section-alt reveal-on-scroll">
-            <h2>Experience & Philosophy</h2>
-            <div class="timeline">
-                <article class="timeline-item">
+        <!-- EXPERIENCE & PHILOSOPHY (EDITORIAL SPLIT — NO CARD BLOAT) -->
+        <section id="experience" class="section-block reveal-on-scroll">
+            <div class="section-header">
+                <p class="section-kicker">06 / Experience</p>
+                <h2>Experience &amp; Philosophy</h2>
+            </div>
+
+            <div class="experience-split">
+                <article class="experience-lead">
+                    <div class="experience-meta-row">
+                        <span class="experience-period">2012 — Present</span>
+                        <span class="experience-badge">videokurs.pl</span>
+                    </div>
                     <h3>Owner · Self-employed (2012 — Present)</h3>
                     <p>Operated an independent education business through videokurs.pl, creating practical technical training and long-term value for learners.</p>
                 </article>
-                <article class="timeline-item">
-                    <h3>Educator who simplifies complexity</h3>
-                    <p>I explain engineering concepts like LEGO blocks: small understandable parts that become robust systems when combined thoughtfully.</p>
-                </article>
-                <article class="timeline-item">
-                    <h3>Builder mindset in every project</h3>
-                    <p>From concept to production, I focus on usability, clarity, and momentum—shipping things people can actually use.</p>
-                </article>
+
+                <div class="experience-pillars">
+                    <article class="experience-pillar">
+                        <span class="experience-period">Teaching</span>
+                        <h3>Educator who simplifies complexity</h3>
+                        <p>I explain engineering concepts like LEGO blocks: small understandable parts that become robust systems when combined thoughtfully.</p>
+                    </article>
+
+                    <article class="experience-pillar">
+                        <span class="experience-period">Execution</span>
+                        <h3>Builder mindset in every project</h3>
+                        <p>From concept to production, I focus on usability, clarity, and momentum—shipping things people can actually use.</p>
+                    </article>
+                </div>
             </div>
         </section>
 
-        <section id="origin-story" class="section">
-            <h2>Journey timeline</h2>
-            <div class="story-timeline">
-                <article class="story-year reveal-on-scroll"><h3>2000</h3><p>First websites and experiments with code.</p></article>
-                <article class="story-year reveal-on-scroll"><h3>2012</h3><p>Launched first programming course and education business.</p></article>
-                <article class="story-year reveal-on-scroll"><h3>2018</h3><p>Crossed 100k students through practical, structured courses.</p></article>
-                <article class="story-year reveal-on-scroll"><h3>2024</h3><p>Reached 350k+ learners and expanded into AI-native workflows.</p></article>
+        <!-- JOURNEY TIMELINE -->
+        <section id="origin-story" class="section-block reveal-on-scroll">
+            <div class="section-header">
+                <p class="section-kicker">07 / Timeline</p>
+                <h2>Journey timeline</h2>
             </div>
-        </section>
 
-        <section id="skills" class="section reveal-on-scroll">
-            <h2>Core Skills</h2>
-            <div class="skills-groups skills-groups-rich">
-                <article class="skill-group">
-                    <h3>Frontend Technologies</h3>
-                    <div class="badge-grid">
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"></span>
+            <div class="vertical-timeline">
+                <article class="v-timeline-item">
+                    <div class="v-timeline-marker" aria-hidden="true"><span></span></div>
+                    <div class="v-timeline-year">2000</div>
+                    <div class="v-timeline-body">
+                        <p>First websites and experiments with code.</p>
                     </div>
                 </article>
-                <article class="skill-group">
-                    <h3>Backend & Languages</h3>
-                    <div class="badge-grid">
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"></span>
+                <article class="v-timeline-item">
+                    <div class="v-timeline-marker" aria-hidden="true"><span></span></div>
+                    <div class="v-timeline-year">2012</div>
+                    <div class="v-timeline-body">
+                        <p>Launched first programming course and education business.</p>
                     </div>
                 </article>
-                <article class="skill-group">
-                    <h3>Tools, Product & Education</h3>
-                    <div class="badge-grid">
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/Prompt%20Engineering-FF6F61?style=for-the-badge&logo=openai&logoColor=white" alt="Prompt Engineering"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/AI%20Workflows-00B2FF?style=for-the-badge&logo=openai&logoColor=white" alt="AI Workflows"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/Marketing-FF4500?style=for-the-badge&logo=mailchimp&logoColor=white" alt="Marketing"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/Self--Development-4CAF50?style=for-the-badge&logo=bookstack&logoColor=white" alt="Self Development"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/Data%20Visualization-6C63FF?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Data Visualization"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/REST%20API%20Integration-0A9396?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API Integration"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/SaaS%20Development-7B2CBF?style=for-the-badge&logo=vercel&logoColor=white" alt="SaaS Development"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/Software%20Architecture-264653?style=for-the-badge&logo=diagramsdotnet&logoColor=white" alt="Software Architecture"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/Git%20%C2%B7%20CI%2FCD%20%C2%B7%20GCP-1D3557?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Git CI/CD GCP"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/SEO%20%C2%B7%20Security%20%C2%B7%20Databases-2A9D8F?style=for-the-badge&logo=google&logoColor=white" alt="SEO Security Databases"></span>
-                        <span class="skill-badge"><img src="https://img.shields.io/badge/Course%20%26%20Curriculum%20Design-E76F51?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Course and Curriculum Design"></span>
+                <article class="v-timeline-item">
+                    <div class="v-timeline-marker" aria-hidden="true"><span></span></div>
+                    <div class="v-timeline-year">2018</div>
+                    <div class="v-timeline-body">
+                        <p>Crossed 100k students through practical, structured courses.</p>
+                    </div>
+                </article>
+                <article class="v-timeline-item v-timeline-item-active">
+                    <div class="v-timeline-marker" aria-hidden="true"><span></span></div>
+                    <div class="v-timeline-year">2024</div>
+                    <div class="v-timeline-body">
+                        <p>Reached 360k+ learners and expanded into AI-native workflows.</p>
                     </div>
                 </article>
             </div>
         </section>
 
-        <section id="testimonials" class="section section-alt reveal-on-scroll">
-            <h2>What Students Say</h2>
-            <div class="testimonials-grid">
-                <blockquote>
-                    <span class="avatar-badge" aria-hidden="true">AK</span>
-                    “The balance of theory and practical examples made programming much easier to understand.”
-                    <cite>Udemy student · C++ course</cite>
+        <!-- CORE SKILLS (RESTORED ICON BADGES IN BALANCED 2+1 LAYOUT) -->
+        <section id="skills" class="section-block reveal-on-scroll">
+            <div class="section-header">
+                <p class="section-kicker">08 / Stack</p>
+                <h2>Core Skills</h2>
+            </div>
+
+            <div class="skills-bento">
+                <article class="skill-group surface-card">
+                    <div class="skill-group-header">
+                        <h3>Frontend Technologies</h3>
+                        <span class="mono-count">06</span>
+                    </div>
+                    <div class="badge-grid">
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" loading="lazy"></span>
+                    </div>
+                </article>
+
+                <article class="skill-group surface-card">
+                    <div class="skill-group-header">
+                        <h3>Backend &amp; Languages</h3>
+                        <span class="mono-count">08</span>
+                    </div>
+                    <div class="badge-grid">
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" loading="lazy"></span>
+                    </div>
+                </article>
+
+                <article class="skill-group skill-group-full surface-card">
+                    <div class="skill-group-header">
+                        <h3>Tools, Product &amp; Education</h3>
+                        <span class="mono-count">11</span>
+                    </div>
+                    <div class="badge-grid">
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/Prompt%20Engineering-FF6F61?style=for-the-badge&logo=openai&logoColor=white" alt="Prompt Engineering" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/AI%20Workflows-00B2FF?style=for-the-badge&logo=openai&logoColor=white" alt="AI Workflows" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/Marketing-FF4500?style=for-the-badge&logo=mailchimp&logoColor=white" alt="Marketing" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/Self--Development-4CAF50?style=for-the-badge&logo=bookstack&logoColor=white" alt="Self Development" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/Data%20Visualization-6C63FF?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Data Visualization" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/REST%20API%20Integration-0A9396?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API Integration" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/SaaS%20Development-7B2CBF?style=for-the-badge&logo=vercel&logoColor=white" alt="SaaS Development" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/Software%20Architecture-264653?style=for-the-badge&logo=diagramsdotnet&logoColor=white" alt="Software Architecture" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/Git%20%C2%B7%20CI%2FCD%20%C2%B7%20GCP-1D3557?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Git CI/CD GCP" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/SEO%20%C2%B7%20Security%20%C2%B7%20Databases-2A9D8F?style=for-the-badge&logo=google&logoColor=white" alt="SEO Security Databases" loading="lazy"></span>
+                        <span class="skill-badge"><img src="https://img.shields.io/badge/Course%20%26%20Curriculum%20Design-E76F51?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Course and Curriculum Design" loading="lazy"></span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS (EDITORIAL HAIRLINE COLUMNS) -->
+        <section id="testimonials" class="section-block reveal-on-scroll">
+            <div class="section-header">
+                <p class="section-kicker">09 / Reviews</p>
+                <h2>What Students Say</h2>
+            </div>
+
+            <div class="testimonials-strip">
+                <blockquote class="testimonial-col">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <p class="testimonial-quote">“The balance of theory and practical examples made programming much easier to understand.”</p>
+                    <footer class="testimonial-footer">
+                        <span class="avatar-badge" aria-hidden="true">AK</span>
+                        <cite>Udemy student · C++ course</cite>
+                    </footer>
                 </blockquote>
-                <blockquote>
-                    <span class="avatar-badge" aria-hidden="true">MJ</span>
-                    “Arkadiusz focuses on the important parts and explains the core of JavaScript in detail.”
-                    <cite>Udemy student · JavaScript course</cite>
+
+                <blockquote class="testimonial-col">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <p class="testimonial-quote">“Arkadiusz focuses on the important parts and explains the core of JavaScript in detail.”</p>
+                    <footer class="testimonial-footer">
+                        <span class="avatar-badge" aria-hidden="true">MJ</span>
+                        <cite>Udemy student · JavaScript course</cite>
+                    </footer>
                 </blockquote>
-                <blockquote>
-                    <span class="avatar-badge" aria-hidden="true">KP</span>
-                    “This is one of the best structured courses I’ve taken—from basics to advanced topics.”
-                    <cite>Udemy student · C++ course</cite>
+
+                <blockquote class="testimonial-col">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <p class="testimonial-quote">“This is one of the best structured courses I’ve taken—from basics to advanced topics.”</p>
+                    <footer class="testimonial-footer">
+                        <span class="avatar-badge" aria-hidden="true">KP</span>
+                        <cite>Udemy student · C++ course</cite>
+                    </footer>
                 </blockquote>
             </div>
         </section>
 
-        <section id="now" class="section reveal-on-scroll">
-            <h2>Now</h2>
-            <p>Currently building and exploring:</p>
-            <ul class="now-list">
-                <li>AI agents for real workflows</li>
-                <li>LLM systems for code understanding</li>
-                <li>New developer education formats</li>
-                <li>Scalable software architecture</li>
-            </ul>
-        </section>
-
-        <section id="contact-cta" class="section section-alt reveal-on-scroll">
-            <h2>Let’s build something meaningful together</h2>
-            <p>Open to roles and collaborations where engineering quality, product outcomes, and education mindset matter.</p>
-            <a href="contact.html" class="cta-button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm0 2v.7L12 13l9-5.3V7H3Zm18 3-8.5 5a1 1 0 0 1-1 0L3 10v7h18v-7Z" fill="currentColor"/></svg>Contact Me</a>
+        <!-- CLOSING CTA -->
+        <section id="contact-cta" class="section-block reveal-on-scroll">
+            <div class="cta-banner">
+                <p class="eyebrow">Open to collaboration</p>
+                <h2>Let’s build something <em class="serif-accent">meaningful</em> together</h2>
+                <p class="cta-subtitle">Open to roles and collaborations where engineering quality, product outcomes, and education mindset matter.</p>
+                <div class="cta-banner-actions">
+                    <a href="contact.html" class="cta-button">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm0 2v.7L12 13l9-5.3V7H3Zm18 3-8.5 5a1 1 0 0 1-1 0L3 10v7h18v-7Z" fill="currentColor"/></svg>
+                        Contact Me
+                    </a>
+                    <a href="about.html" class="ghost-button">Read My Story</a>
+                </div>
+            </div>
         </section>
     </main>
 
