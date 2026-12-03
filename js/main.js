@@ -63,12 +63,13 @@ function initStaggerIndices() {
     });
 
     const staggerGroups = [
+        { selector: '.systems-grid .system-item', stepMs: 90 },
         { selector: '.achievement-ledger .achievement-row', stepMs: 75 },
         { selector: '.playbook-band .playbook-col', stepMs: 85 },
         { selector: '.testimonials-strip .testimonial-col', stepMs: 85 },
         { selector: '.course-grid .course-card', stepMs: 95 },
         { selector: '.now-list li', stepMs: 65 },
-        { selector: '#skills .skill-badge', stepMs: 22 }
+        { selector: '#skills .skill-badge', stepMs: 18 }
     ];
 
     staggerGroups.forEach(({ selector, stepMs }) => {
